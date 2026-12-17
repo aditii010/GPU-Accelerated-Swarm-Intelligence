@@ -186,3 +186,8 @@ pip install numpy numba matplotlib
 ## Next Steps (Module 2)
 
 Distributed task allocation — assign N drones to M targets such that total travel distance is minimised globally. The cost matrix (N×M drone-target distances) is a natural GPU workload. The Hungarian algorithm gives provably optimal assignment. At scale, GPU construction of the cost matrix becomes the bottleneck — the same crossover story as Module 1, applied to a different problem.
+
+
+---
+
+More of my GPU and LLM systems work: [github.com/aditii010](https://github.com/aditii010)
