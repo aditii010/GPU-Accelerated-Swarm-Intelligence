@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+matplotlib
+numba>=0.58
+# GPU backend: pick the CuPy build for your CUDA version (Kaggle T4 runs CUDA 12)
+cupy-cuda12x
