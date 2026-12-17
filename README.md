@@ -5,10 +5,10 @@
 
 <p align="center">
   <img src="swarm_gpu.gif" width="300" alt="100 drones flocking around obstacles, simulated with CuPy on a Tesla T4">
-  &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-swarm-dark.svg"><img alt="Numba is 8.7x faster than NumPy at 1,000 drones" src="assets/card-swarm-light.svg" width="430"></picture>
 </p>
-<p align="center"><sub>Left: 100 drones flocking around obstacles, simulated on a Tesla T4. Right: time per tick on three backends.</sub></p>
+<p align="center"><sub>100 drones flocking around obstacles, simulated on a Tesla T4.</sub></p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-swarm-dark.svg"><img alt="Time per tick at 1,000 drones: NumPy 33.59 ms, CuPy 4.43 ms, Numba JIT 3.84 ms" src="assets/card-swarm-light.svg" width="100%"></picture>
 
 ## What This Is
 
