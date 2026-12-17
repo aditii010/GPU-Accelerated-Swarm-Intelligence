@@ -2,6 +2,13 @@
 ### GPU-Accelerated Swarm Intelligence: 8.7× Faster Coordination for 1,000-Drone UAV Simulations
 
 ![Python](https://img.shields.io/badge/Python-3.12-blue) ![NumPy](https://img.shields.io/badge/NumPy-2.0-blue)
+
+<p align="center">
+  <img src="swarm_gpu.gif" width="300" alt="100 drones flocking around obstacles, simulated with CuPy on a Tesla T4">
+  &nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-swarm-dark.svg"><img alt="Numba is 8.7x faster than NumPy at 1,000 drones" src="assets/card-swarm-light.svg" width="430"></picture>
+</p>
+<p align="center"><sub>Left: 100 drones flocking around obstacles, simulated on a Tesla T4. Right: time per tick on three backends.</sub></p>
 ## What This Is
 
 A from-scratch, vectorised physics engine that simulates 100–1,000 autonomous drones with emergent flocking behaviour, obstacle avoidance, and battery modelling — then systematically benchmarks three levels of hardware acceleration to find exactly where parallelism pays off.
